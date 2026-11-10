@@ -1,0 +1,3 @@
+> 🌍 **English** · [Português](Configuration-pt) · [Español](Configuration-es) · [Français](Configuration-fr) · [Italiano](Configuration-it)
+
+> This page moved to **[Configuração](Configuration-pt)**.
